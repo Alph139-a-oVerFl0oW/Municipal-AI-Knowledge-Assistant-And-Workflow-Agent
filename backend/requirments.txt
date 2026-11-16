@@ -1,0 +1,28 @@
+# --- API ---
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+python-multipart
+
+# --- Database ---
+sqlalchemy
+psycopg[binary]
+pgvector
+
+# --- Document processing ---
+pymupdf
+beautifulsoup4
+
+# --- RAG / search ---
+sentence-transformers
+rank-bm25
+
+# --- LLMs & agents ---
+openai
+langchain-core
+langgraph
+
+# --- Evaluation & dev ---
+pytest
+httpx
